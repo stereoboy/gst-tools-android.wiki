@@ -1,13 +1,14 @@
 # Descriptions
 
 ## Base Code
+### Android
 * Tutorial 2 in https://github.com/stereoboy/gst-docs/tree/master/examples/tutorials/android
 
-### gst-inspect
-* https://github.com/GStreamer/gstreamer/blob/1.20.2/subprojects/gstreamer/tools/gst-inspect.c
-
-### gst-device-monitor
-* https://github.com/GStreamer/gstreamer/blob/1.20.2/subprojects/gst-plugins-base/tools/gst-device-monitor.c
+### GStreamer Code
+* gst-inspect
+  * https://github.com/GStreamer/gstreamer/blob/1.20.2/subprojects/gstreamer/tools/gst-inspect.c
+* gst-device-monitor
+  * https://github.com/GStreamer/gstreamer/blob/1.20.2/subprojects/gst-plugins-base/tools/gst-device-monitor.c
 
 # Setup
 ## Gstreamer 1.20.3
